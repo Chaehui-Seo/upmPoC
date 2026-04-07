@@ -1,0 +1,10 @@
+{
+    "name": "com.upm.poc",
+    "version": "1.0.0",
+    "displayName": "UPMPoC",
+    "description": "UPM PoC - Alert Plugin",
+    "unity": "2022.3",
+    "author": {
+        "name": "CH"
+    }
+}

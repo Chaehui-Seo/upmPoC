@@ -1,0 +1,8 @@
+{
+    "name": "UPMPoC.Runtime",
+    "rootNamespace": "UPMPoC",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}

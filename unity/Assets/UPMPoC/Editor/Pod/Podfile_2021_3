@@ -1,0 +1,12 @@
+source 'https://github.com/CocoaPods/Specs.git'
+
+platform :ios, '13.0'
+
+use_frameworks!
+
+target 'UnityFramework' do
+  # UPMPoC has no CocoaPods dependencies
+end
+
+target 'Unity-iPhone' do
+end

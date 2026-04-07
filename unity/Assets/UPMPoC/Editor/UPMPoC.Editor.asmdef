@@ -1,0 +1,8 @@
+{
+    "name": "UPMPoC.Editor",
+    "rootNamespace": "UPMPoC.Editor",
+    "references": ["UPMPoC.Runtime"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false
+}
